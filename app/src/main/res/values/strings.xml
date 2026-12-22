@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Άγιος Βασίλης</string>
+    <string name="nav_tracker">Χάρτης</string>
+    <string name="nav_santa">Μηνύματα</string>
+    <string name="nav_advent">Advent</string>
+    <string name="nav_games">Παιχνίδια</string>
+    <string name="nav_photo_booth">Φωτογραφία</string>
+    <string name="cd_santa_avatar">Πορτρέτο του Αγίου Βασίλη</string>
+    <string name="cd_workshop_banner">Το εργαστήριο του Αγίου Βασίλη στον Βόρειο Πόλο</string>
+    <string name="cd_world_map">Ζωντανός χάρτης διαδρομής του Αγίου Βασίλη</string>
+    <string name="cd_sound_toggle">Εναλλαγή ηχητικών εφέ</string>
+    <string name="cd_switch_camera">Εναλλαγή κάμερας</string>
+    <string name="cd_capture_photo">Λήψη εορταστικής φωτογραφίας</string>
+    <string name="cd_pick_photo">Επιλογή φωτογραφίας από τη συσκευή</string>
+    <string name="cd_share_photo">Κοινοποίηση φωτογραφίας</string>
+    <string name="cd_save_photo">Αποθήκευση φωτογραφίας</string>
+    <string name="cd_send_message">Αποστολή μηνύματος στον Άγιο Βασίλη</string>
+    <string name="cd_back">Επιστροφή</string>
+</resources>

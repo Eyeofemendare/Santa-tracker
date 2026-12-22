@@ -1,0 +1,6 @@
+{
+  "name": "Άγιος Βασίλης",
+  "description": "Εντοπισμός του Αγίου Βασίλη με ζωντανό χάρτη, εργαστήριο δώρων, αντίστροφη μέτρηση, συνομιλία AI, γράμματα, ημερολόγιο Advent, μίνι-παιχνίδια και εορταστικό Photo Booth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
